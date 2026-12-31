@@ -1,0 +1,13 @@
+# 构建中间产物（部署目录，体积大，不入库）
+app/
+
+# 本地构建脚本（含本机绝对路径，不入库）
+stage.ps1
+build.ps1
+check_*.ps1
+wait_makensis.ps1
+
+# 编辑器/系统
+Thumbs.db
+Desktop.ini
+*.log
